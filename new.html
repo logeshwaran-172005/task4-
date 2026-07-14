@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>College Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+header{
+    background:#003366;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+.container{
+    display:flex;
+}
+
+.sidebar{
+    width:220px;
+    background:#1f2937;
+    min-height:100vh;
+    color:white;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:12px;
+    margin-bottom:10px;
+    background:#374151;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.sidebar ul li:hover{
+    background:#2563eb;
+}
+.sidebar ul li a{
+    text-decoration:none;
+    color:white;
+    display:block;
+}
+
+.sidebar ul li a:hover{
+    color:white;
+}
+
+.main{
+    flex:1;
+    padding:30px;
+}
+
+.cards{
+    display:flex;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:white;
+    width:220px;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+    text-align:center;
+}
+
+.card h3{
+    color:#003366;
+    margin-bottom:10px;
+}
+
+.card p{
+    font-size:24px;
+    font-weight:bold;
+    color:#2563eb;
+}
+
+.notice{
+    margin-top:30px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 8px rgba(0,0,0,0.1);
+}
+
+
+.notice img{
+    width:100%;
+}
+
+}
+
+.notice a{
+    color:#2563eb;
+    text-decoration:none;
+}
+
+.notice a:hover{
+    text-decoration:underline;
+}
+
+button{
+    margin-top:20px;
+    padding:12px 25px;
+    background:#2563eb;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.notice img{
+
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:auto;
+    border-radius:10px;
+
+}
+
+.profile-card{
+    background:white;
+    width:320px;
+    padding:20px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.10);
+    margin:20px;
+}
+
+.profile-img{
+
+    width:180px;
+    height:180px;
+
+    border-radius:50%;
+
+    object-fit:cover;
+
+    border:5px solid #003366;
+
+    display:block;
+
+    margin:0 auto 20px auto;
+
+}
+
+button:hover{
+    background:#1d4ed8;
+}
+
+footer{
+    text-align:center;
+    padding:15px;
+    background:#003366;
+    color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>College Student Dashboard</h1>
+    <p>Welcome to the College Management Portal</p>
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+    <h2>Menu</h2>
+
+    <ul>
+
+        <li><a href="index.html">🏠 Dashboard</a></li>
+
+       
+
+        <li><a href="profile.html">📝 Student profile</a></li>
+
+       
+
+        <li><a href="today-schedule.html">📅 Today's class schedulel Timetable</a></li>
+
+        <li><a href="recent.html"> 📢 Recent activity</a></li>
+
+      
+
+
+        <li><a href="logout.html">🔐 Logout</a></li>
+
+
+    </ul>
+</div>
+
+
+<div class="profile-card">
+ <img class="profile-img" src="logesh.jpg" alt="Student Photo">   
+ <h2>Logeshwaran</h2>
+
+    <p><strong>Register No :</strong> 23CS045</p>
+
+    <p><strong>Department :</strong> Computer Science and Engineering</p>
+
+    <p><strong>Year :</strong> III Year</p>
+
+    <p><strong>Semester :</strong> VI</p>
+
+    <p><strong>Section :</strong> A</p>
+
+    <p><strong>Email :</strong> logeshjayavel426@gmail.com</p>
+
+    <p><strong>Phone :</strong> +91 6383813794</p>
+
+</div>
+
+<br>
+
+
+<div class="notice">
+
+<h2>Latest College Notice</h2>
+
+
+
+<p>
+<p>
+The Course Management System provides students with easy access to academic information. Students can manage course registrations, view ongoing and completed courses, enroll in available electives, access course materials, monitor course progress, check credit details, and stay updated with important academic announcements.
+
+</p>
+
+<img src="C:\Users\loges\OneDrive\Desktop\ONLINE\logo-new-acet-may-2024-2-1.png" alt="College Campus">
+
+<br><br>
+<center>
+<a href="https://acetcbe.edu.in/" target="_blank">
+Visit Akshaya College of Engineering and Technology
+</a>
+</center>
+<br>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2026 College Dashboard | Developed using HTML, CSS & JavaScript
+</footer>
+
+
+</body>
+</html>
